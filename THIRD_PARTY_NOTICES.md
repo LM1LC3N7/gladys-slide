@@ -45,3 +45,5 @@ The cloud API of the library (deprecated) is not ported.
 gladys-ismartgate) and the structure of `src/app.js`, `src/config.js` and
 `src/store.js` (after gladys-ismartgate) come from integrations of the same
 author, under the Apache License 2.0 of this repository (the `LICENSE` file).
+
+Slide and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Innovation in Motion.

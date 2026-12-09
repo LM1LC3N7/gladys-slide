@@ -94,5 +94,6 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE)); ported logic under Apache-2.0, see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Slide is a trademark of
-Innovation in Motion; this project is not affiliated with Innovation in Motion.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+Slide and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Innovation in Motion.

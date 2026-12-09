@@ -100,6 +100,6 @@ HomeKit or an assistant (MCP) closes it, as expected.
 ## Credits
 
 Logic ported from [goslide-api](https://github.com/ualex73/goslide-api)
-(Apache-2.0), the library of the Slide integration of Home Assistant. Slide is
-a trademark of Innovation in Motion; this project is not affiliated with
-Innovation in Motion.
+(Apache-2.0), the library of the Slide integration of Home Assistant.
+
+Slide and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Innovation in Motion.

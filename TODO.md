@@ -113,3 +113,4 @@ up to date at the end of every milestone.
 - **Pauses** (429, 5xx) per Slide, 1 min to 6 h (Retry-After honoured within
   the bounds), never shorter than the interval; STOP still goes through.
 - **No Touch&Go switch in v1**: it changes the configuration of the Slide.
+- Logo (2026-12-09): none. innovationinmotion.com and slide.co only redirect to a parked / for-sale page (no official site, no logo, no brand rules, no owner readable): marks attributed to "their respective owner", Innovation in Motion kept only in the non-affiliation sentence.

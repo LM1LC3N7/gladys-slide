@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice completed (unofficial, not affiliated; no logo on the cover)
+
 ## [0.1.3] - 2026-12-03
 
 ### Security

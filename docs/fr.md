@@ -104,6 +104,6 @@ Google, d'Alexa, de HomeKit ou d'un assistant (MCP) le ferme, comme attendu.
 ## Crédits
 
 Logique reprise de [goslide-api](https://github.com/ualex73/goslide-api)
-(Apache-2.0), la bibliothèque de l'intégration Slide de Home Assistant. Slide
-est une marque d'Innovation in Motion ; ce projet est sans lien avec Innovation
-in Motion.
+(Apache-2.0), la bibliothèque de l'intégration Slide de Home Assistant.
+
+Slide et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Innovation in Motion ni approuvée par Innovation in Motion.
